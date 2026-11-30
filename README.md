@@ -245,8 +245,6 @@ The monitoring component classifies system health based on the configured evalua
 
 ## My Contributions and Learning
 
-I extended an existing open-source monitoring project and worked on understanding and improving its functionality.
-
 My contributions include:
 
 - Developed a web-based monitoring dashboard using HTML, CSS, and JavaScript.
